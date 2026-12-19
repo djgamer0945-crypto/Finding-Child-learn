@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Six observation categories">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#160f24"/>
+      <stop offset="100%" stop-color="#1a2230"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-5%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+    <filter id="glowP" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <text x="600" y="52" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#f3e8ff" font-weight="800" text-anchor="middle">Named observation categories</text>
+  <text x="600" y="78" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#b8a9cc" text-anchor="middle">The 6 categories named in the brief (selectable in the form, visible in the record view)</text>
+
+  <!-- card 1 -->
+  <g transform="translate(55,115)" filter="url(#cardShadow)">
+    <path d="M0 18 L155 0 L310 18 L310 150 L155 168 L0 150 Z" fill="#4c2f78"/>
+    <path d="M0 18 L155 36 L155 168 L0 150 Z" fill="#3a2160"/>
+    <path d="M155 36 L310 18 L310 150 L155 168 Z" fill="#5b3a8f"/>
+    <path d="M0 18 L155 0 L310 18 L155 36 Z" fill="#7c5bb5"/>
+    <circle cx="155" cy="62" r="24" fill="#c084fc" fill-opacity="0.2" stroke="#d8b4fe" stroke-width="1.5"/>
+    <text x="155" y="69" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#e9d5ff" text-anchor="middle">🌱</text>
+    <text x="155" y="112" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">General</text>
+    <text x="155" y="132" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">development</text>
+  </g>
+
+  <!-- card 2 -->
+  <g transform="translate(235,145)" filter="url(#cardShadow)">
+    <path d="M0 18 L140 0 L280 18 L280 138 L140 156 L0 138 Z" fill="#1f5c5a"/>
+    <path d="M0 18 L140 36 L140 156 L0 138 Z" fill="#184a48"/>
+    <path d="M140 36 L280 18 L280 138 L140 156 Z" fill="#277370"/>
+    <path d="M0 18 L140 0 L280 18 L140 36 Z" fill="#3aa8a2"/>
+    <circle cx="140" cy="60" r="24" fill="#5eead4" fill-opacity="0.18" stroke="#99f6e4" stroke-width="1.5"/>
+    <text x="140" y="67" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ccfbf1" text-anchor="middle">🤝</text>
+    <text x="140" y="114" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Behaviour</text>
+  </g>
+
+  <!-- card 3 -->
+  <g transform="translate(445,110)" filter="url(#cardShadow)">
+    <path d="M0 18 L130 0 L260 18 L260 145 L130 163 L0 145 Z" fill="#7a3a5a"/>
+    <path d="M0 18 L130 36 L130 163 L0 145 Z" fill="#622d48"/>
+    <path d="M130 36 L260 18 L260 145 L130 163 Z" fill="#94486e"/>
+    <path d="M0 18 L130 0 L260 18 L130 36 Z" fill="#c06a98"/>
+    <circle cx="130" cy="62" r="24" fill="#f9a8d4" fill-opacity="0.18" stroke="#fbcfe8" stroke-width="1.5"/>
+    <text x="130" y="69" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#fce7f3" text-anchor="middle">🧠</text>
+    <text x="130" y="116" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Memory</text>
+  </g>
+
+  <!-- card 4 -->
+  <g transform="translate(640,145)" filter="url(#cardShadow)">
+    <path d="M0 18 L140 0 L280 18 L280 138 L140 156 L0 138 Z" fill="#6a4a1e"/>
+    <path d="M0 18 L140 36 L140 156 L0 138 Z" fill="#543a16"/>
+    <path d="M140 36 L280 18 L280 138 L140 156 Z" fill="#845d25"/>
+    <path d="M0 18 L140 0 L280 18 L140 36 Z" fill="#d4a24a"/>
+    <circle cx="140" cy="60" r="24" fill="#fcd34d" fill-opacity="0.18" stroke="#fde68a" stroke-width="1.5"/>
+    <text x="140" y="67" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#fef3c7" text-anchor="middle">💬</text>
+    <text x="140" y="106" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">Language</text>
+    <text x="140" y="126" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">proficiency</text>
+  </g>
+
+  <!-- card 5 -->
+  <g transform="translate(845,112)" filter="url(#cardShadow)">
+    <path d="M0 18 L125 0 L250 18 L250 145 L125 163 L0 145 Z" fill="#1f4f7a"/>
+    <path d="M0 18 L125 36 L125 163 L0 145 Z" fill="#183f63"/>
+    <path d="M125 36 L250 18 L250 145 L125 163 Z" fill="#286294"/>
+    <path d="M0 18 L125 0 L250 18 L125 36 Z" fill="#5aa2e0"/>
+    <circle cx="125" cy="62" r="24" fill="#93c5fd" fill-opacity="0.18" stroke="#bfdbfe" stroke-width="1.5"/>
+    <text x="125" y="69" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#dbeafe" text-anchor="middle">📖</text>
+    <text x="125" y="116" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#ffffff" font-weight="700" text-anchor="middle">Comprehension</text>
+  </g>
+
+  <!-- card 6 -->
+  <g transform="translate(1005,148)" filter="url(#cardShadow)">
+    <path d="M0 18 L82 0 L165 18 L165 135 L82 153 L0 135 Z" fill="#4a6a2a"/>
+    <path d="M0 18 L82 36 L82 153 L0 135 Z" fill="#3b5521"/>
+    <path d="M82 36 L165 18 L165 135 L82 153 Z" fill="#5d8435"/>
+    <path d="M0 18 L82 0 L165 18 L82 36 Z" fill="#93c45a"/>
+    <circle cx="82" cy="58" r="22" fill="#bef264" fill-opacity="0.16" stroke="#d9f99d" stroke-width="1.5"/>
+    <text x="82" y="65" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#ecfccb" text-anchor="middle">🧩</text>
+    <text x="82" y="102" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">Conceptual</text>
+    <text x="82" y="120" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">understanding</text>
+  </g>
+
+  <!-- base shadow line -->
+  <ellipse cx="620" cy="335" rx="480" ry="16" fill="#000" fill-opacity="0.25"/>
+</svg>
