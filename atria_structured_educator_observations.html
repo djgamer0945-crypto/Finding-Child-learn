@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -38,6 +38,15 @@
 <section id="formView" class="workspace">
   <div class="panel">
     <div class="panel-head"><div><h2>New observation entry</h2><p>Complete the fields below to add a record. Fields marked with * are required. All sample names are simulated (no real child information).</p></div><span class="chip">FORM 01</span></div>
+    <div class="panel-body" style="padding-top:0;padding-bottom:0">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px 0">
+        <span class="chip">Required: Student/sample ID *</span>
+        <span class="chip">Required: Observation date *</span>
+        <span class="chip">Required: Category *</span>
+        <span class="chip">Required: Observation details *</span>
+        <span class="chip">Simulated student record (no real child)</span>
+      </div>
+    </div>
     <form id="observationForm" class="panel-body">
       <div class="step-label"><span class="step-number">1</span> Student & date</div>
       <div class="field-grid">
@@ -63,6 +72,12 @@
 </section>
 <section id="recordsView" class="records-view panel">
   <div class="panel-head"><div><h2>Observation records</h2><p>Review saved entries. Each record shows the simulated student, observation date, category, and observation details.</p></div><button class="btn" id="exportBtn" type="button">Export CSV</button></div>
+    <div class="filterbar" style="padding-top:0">
+      <span class="chip">Record details shown: Simulated student</span>
+      <span class="chip">Observation date</span>
+      <span class="chip">Category (named)</span>
+      <span class="chip">Observation details</span>
+    </div>
   <div class="filterbar"><input id="search" type="search" placeholder="Search student or observation..." aria-label="Search records"><select id="filterCategory" aria-label="Filter by category"><option value="">All categories</option><option>General development</option><option>Behaviour</option><option>Motor skills</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option></select><select id="sortOrder" aria-label="Sort records"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
   <div id="recordsList" class="records-body"></div>
 </section>
