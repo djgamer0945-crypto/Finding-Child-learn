@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atria | Structured Educator Observations</title>
+<style>
+:root{--bg:#0e1014;--sidebar:#121419;--surface:#181b22;--surface2:#20242d;--line:#2b303b;--text:#edf0f7;--muted:#9ba3b4;--accent:#c58bea;--accent2:#a86bd7;--good:#8ed8ad;--warn:#f2c879;--danger:#ff9b9b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.shell{min-height:100vh;display:grid;grid-template-columns:230px 1fr}.sidebar{background:var(--sidebar);border-right:1px solid var(--line);padding:22px 14px;display:flex;flex-direction:column;gap:24px}.logo{display:flex;align-items:center;gap:10px;padding:0 9px;font-weight:800;font-size:18px;letter-spacing:.2px}.logo-mark{width:31px;height:31px;display:grid;place-items:center;border-radius:9px;background:var(--accent);color:#24152f;font-weight:900}.small-label{font-size:10px;letter-spacing:1.4px;color:#727b8c;font-weight:800;padding:0 11px;margin-bottom:4px}.nav{display:grid;gap:5px}.nav button{background:transparent;color:#abb2c0;border:0;text-align:left;padding:11px 12px;border-radius:9px;display:flex;gap:11px;align-items:center}.nav button:hover{background:#20232b;color:white}.nav button.active{background:#30223a;color:#edcaff;box-shadow:inset 3px 0 var(--accent)}.nav-icon{width:20px;text-align:center;font-size:16px}.side-bottom{margin-top:auto;border-top:1px solid var(--line);padding:16px 9px 0;display:flex;gap:10px;align-items:center}.avatar{height:34px;width:34px;border-radius:50%;display:grid;place-items:center;background:#49385b;color:#f3dfff;font-weight:800}.side-bottom small{display:block;color:var(--muted);font-size:11px}.main{min-width:0}.topbar{height:66px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;background:#111318;gap:12px}.crumb{color:var(--muted);font-size:12px}.crumb b{color:#e8eaf1;font-weight:600}.top-right{display:flex;align-items:center;gap:13px}.demo-tag{border:1px solid #544066;background:#271e30;color:#dcb9f6;border-radius:20px;padding:5px 10px;font-size:11px}.content{max-width:1250px;margin:auto;padding:29px 30px 42px}.page-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:1.3px;font-size:10px;font-weight:800}.page-head h1{font-size:clamp(24px,3vw,31px);letter-spacing:-.6px;margin:5px 0 5px}.page-head p{color:var(--muted);margin:0}.btn{border:1px solid var(--line);border-radius:9px;padding:10px 14px;background:var(--surface2);color:var(--text);font-weight:650}.btn.primary{background:var(--accent);border-color:var(--accent);color:#21132c}.btn.primary:hover{background:#d4a3f3}.btn:hover{filter:brightness(1.1)}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}.metric{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;align-items:center;gap:13px}.metric-icon{width:41px;height:41px;border-radius:11px;background:#30233b;color:#d9a8fa;display:grid;place-items:center;font-size:19px}.metric:nth-child(2) .metric-icon{background:#1d352b;color:var(--good)}.metric:nth-child(3) .metric-icon{background:#383024;color:var(--warn)}.metric .label{font-size:12px;color:var(--muted)}.metric .value{font-size:25px;font-weight:800;line-height:1.25;margin-top:3px}.workspace{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr);gap:18px;align-items:start}.panel{border:1px solid var(--line);border-radius:13px;background:var(--surface);overflow:hidden}.panel-head{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.panel-head h2{font-size:16px;margin:0}.panel-head p{color:var(--muted);font-size:12px;margin:4px 0 0}.panel-body{padding:20px}.step-label{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:800;margin-bottom:13px}.step-number{display:grid;place-items:center;width:22px;height:22px;border-radius:7px;background:#30233b;color:#e5c2ff}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 13px}.field{margin-bottom:14px}.field.full{grid-column:1/-1}label{display:block;font-weight:650;font-size:12px;margin-bottom:6px;color:#d8dce6}input,select,textarea{display:block;width:100%;background:#111319;color:var(--text);border:1px solid #343946;border-radius:8px;padding:11px 12px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--accent);box-shadow:0 0 0 3px #c58bea1c}textarea{min-height:118px;resize:vertical}input::placeholder,textarea::placeholder{color:#687184}.help{font-size:11px;color:var(--muted);margin-top:5px}.form-footer{border-top:1px solid var(--line);padding-top:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.privacy{font-size:11px;color:var(--muted);max-width:250px}.form-buttons{display:flex;gap:8px}.right-stack{display:grid;gap:18px}.category-list{display:grid;gap:13px}.category-row{display:flex;justify-content:space-between;align-items:center;gap:12px}.cat-name{display:flex;align-items:center;gap:9px;font-size:12px}.dot{width:8px;height:8px;border-radius:3px;background:var(--accent)}.category-row:nth-child(2) .dot{background:#8ed8ad}.category-row:nth-child(3) .dot{background:#f2c879}.category-row:nth-child(4) .dot{background:#8bbdff}.category-row:nth-child(5) .dot{background:#f49ab6}.category-row:nth-child(6) .dot{background:#a9a0ff}.cat-count{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}.empty-mini{color:var(--muted);font-size:12px;padding:6px 0}.tip{display:flex;gap:11px;align-items:flex-start}.tip-icon{font-size:18px;color:var(--accent)}.tip strong{font-size:12px;display:block;margin-bottom:4px}.tip p{color:var(--muted);font-size:12px;margin:0}.records-view{display:none}.filterbar{display:flex;gap:10px;flex-wrap:wrap;padding:16px 18px;border-bottom:1px solid var(--line)}.filterbar input{flex:1;min-width:190px}.filterbar select{width:auto;min-width:160px}.records-body{padding:0 18px 18px}.record{padding:16px 2px;border-bottom:1px solid var(--line)}.record:last-child{border-bottom:0}.record-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.record h3{font-size:14px;margin:0 0 3px}.record-meta{font-size:11px;color:var(--muted)}.chip{display:inline-block;border:1px solid #544066;background:#2c2135;color:#e5c4ff;padding:4px 8px;border-radius:20px;font-size:10px;white-space:nowrap}.record p{color:#c4cad5;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0;font-size:13px}.record-actions{display:flex;gap:8px}.mini-btn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:7px;padding:5px 8px;font-size:11px}.mini-btn.delete{color:var(--danger)}.empty{padding:40px 15px;text-align:center;color:var(--muted);font-size:13px}.empty b{display:block;color:#e5e7ed;margin-bottom:5px}.toast{position:fixed;right:20px;bottom:20px;background:#1e3529;border:1px solid #3c7453;color:#c5f3d5;border-radius:10px;padding:12px 16px;box-shadow:0 8px 30px #0006;display:none;z-index:5}.toast.show{display:block}.mobile-menu{display:none}
+@media(max-width:900px){.shell{grid-template-columns:72px 1fr}.sidebar{padding:20px 9px}.logo{padding:0;justify-content:center}.logo-text,.small-label,.nav-text,.side-user{display:none}.nav button{justify-content:center;padding:12px 5px}.side-bottom{justify-content:center;padding:14px 0 0}.workspace{grid-template-columns:1fr}.right-stack{grid-template-columns:1fr 1fr}.content{padding:24px 20px}}
+@media(max-width:600px){.shell{display:block}.sidebar{display:none}.topbar{height:56px;padding:0 15px}.content{padding:21px 13px 32px}.metrics{gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}.metric{padding:12px 9px;display:block}.metric-icon{width:31px;height:31px;margin-bottom:8px}.metric .label{font-size:10px}.metric .value{font-size:22px}.workspace{gap:13px}.panel-body{padding:15px}.panel-head{padding:15px}.field-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.right-stack{grid-template-columns:1fr}.form-footer{align-items:flex-start}.privacy{max-width:100%;order:2}.form-buttons{width:100%}.form-buttons button{flex:1}.filterbar{padding:13px;display:grid}.filterbar select{width:100%}.records-body{padding:0 13px 13px}.record-head{display:block}.chip{margin-top:8px}.demo-tag{font-size:10px}.page-head .btn{width:100%}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+  <div class="logo"><span class="logo-mark">A</span><span class="logo-text">Atria <span style="color:#c58bea">SIP</span></span></div>
+  <div><div class="small-label">WORKSPACE</div><nav class="nav">
+    <button type="button" data-view="overview"><span class="nav-icon">⌂</span><span class="nav-text">Overview</span></button>
+    <button type="button" data-view="form" class="active"><span class="nav-icon">＋</span><span class="nav-text">Add observation</span></button>
+    <button type="button" data-view="records"><span class="nav-icon">▤</span><span class="nav-text">Observation records</span></button>
+  </nav></div>
+  <div><div class="small-label">REFERENCE</div><nav class="nav">
+    <button type="button" data-view="guidance"><span class="nav-icon">ⓘ</span><span class="nav-text">Guidelines</span></button>
+  </nav></div>
+  <div class="side-bottom"><div class="avatar">D</div><div class="side-user"><strong style="font-size:12px">Educator Demo</strong><small>Prototype workspace</small></div></div>
+</aside>
+<div class="main">
+<header class="topbar"><div class="crumb">Workspace&nbsp; / &nbsp;<b id="crumbName">Add observation</b></div><div class="top-right"><span class="demo-tag">DEMO · NOT CONNECTED</span><div class="avatar" style="width:30px;height:30px;font-size:12px">D</div></div></header>
+<main class="content">
+<section class="page-head"><div><div class="eyebrow">Learning & development</div><h1 id="pageTitle">Structured educator observations</h1><p id="pageSubtitle">Capture clear, dated observations in one organised place.</p></div><button class="btn primary" id="newBtn" type="button">＋ New observation</button></section>
+<section class="metrics" aria-label="Summary statistics">
+  <div class="metric"><div class="metric-icon">▤</div><div><div class="label">Total records</div><div class="value" id="totalCount">0</div></div></div>
+  <div class="metric"><div class="metric-icon">✓</div><div><div class="label">Categories used</div><div class="value" id="categoryCount">0</div></div></div>
+  <div class="metric"><div class="metric-icon">◷</div><div><div class="label">Latest entry</div><div class="value" id="latestCount" style="font-size:17px;margin-top:7px">—</div></div></div>
+</section>
+<section id="formView" class="workspace">
+  <div class="panel">
+    <div class="panel-head"><div><h2>New observation entry</h2><p>Complete the fields below to add a record.</p></div><span class="chip">FORM · 01</span></div>
+    <form id="observationForm" class="panel-body">
+      <div class="step-label"><span class="step-number">1</span> Student & date</div>
+      <div class="field-grid">
+        <div class="field"><label for="student">Student name / sample ID *</label><input id="student" required maxlength="80" value="Sample Student 01" placeholder="Enter sample ID"></div>
+        <div class="field"><label for="date">Observation date *</label><input id="date" type="date" required></div>
+      </div>
+      <div class="step-label" style="margin-top:5px"><span class="step-number">2</span> Observation details</div>
+      <div class="field"><label for="category">Development category *</label><select id="category" required>
+        <option value="">Choose a category</option><option>General development</option><option>Behaviour</option><option>Motor skills</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option>
+      </select></div>
+      <div class="field"><label for="details">What did you observe? *</label><textarea id="details" required maxlength="2000" placeholder="Write a factual, respectful description of the activity, response, or skill observed."></textarea><div class="help">Tip: describe what happened, rather than making assumptions or labels.</div></div>
+      <div class="form-footer"><div class="privacy">Use fictional/sample information only. This demo stores entries locally in this browser.</div><div class="form-buttons"><button class="btn" id="resetBtn" type="button">Reset</button><button class="btn primary" type="submit">Save record ↗</button></div></div>
+    </form>
+  </div>
+  <div class="right-stack">
+    <div class="panel"><div class="panel-head"><div><h2>Observation categories</h2><p>Records by selected category</p></div></div><div class="panel-body"><div class="category-list" id="categoryStats"></div></div></div>
+    <div class="panel"><div class="panel-head"><div><h2>Good observation practice</h2><p>Quick reminders for educators</p></div></div><div class="panel-body" style="display:grid;gap:15px">
+      <div class="tip"><div class="tip-icon">◎</div><div><strong>Be specific</strong><p>Record actions or words that were actually observed.</p></div></div>
+      <div class="tip"><div class="tip-icon">◷</div><div><strong>Add a date</strong><p>A date helps place the observation in context.</p></div></div>
+      <div class="tip"><div class="tip-icon">◇</div><div><strong>Choose one category</strong><p>Select the category that best matches the observation.</p></div></div>
+    </div></div>
+  </div>
+</section>
+<section id="recordsView" class="records-view panel">
+  <div class="panel-head"><div><h2>Observation records</h2><p>Review entries created in this demo.</p></div><button class="btn" id="exportBtn" type="button">↓ Export CSV</button></div>
+  <div class="filterbar"><input id="search" type="search" placeholder="Search student or observation…" aria-label="Search records"><select id="filterCategory" aria-label="Filter by category"><option value="">All categories</option><option>General development</option><option>Behaviour</option><option>Motor skills</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option></select><select id="sortOrder" aria-label="Sort records"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
+  <div id="recordsList" class="records-body"></div>
+</section>
+<section id="guidanceView" class="panel" style="display:none"><div class="panel-head"><div><h2>Guidelines for structured observations</h2><p>Suggested workflow based on the task brief.</p></div></div><div class="panel-body" style="max-width:760px"><ol style="padding-left:22px;color:#d3d8e2"><li style="margin:0 0 12px">Identify the sample student using a fictional name or ID.</li><li style="margin:0 0 12px">Set the date when the observation was made.</li><li style="margin:0 0 12px">Choose the best matching category: general development, behaviour, motor skills, language proficiency, comprehension, or conceptual understanding.</li><li style="margin:0 0 12px">Write a concise, factual note using plain language.</li><li style="margin:0 0 12px">Save the entry and verify it appears in Observation records.</li></ol><div class="tip" style="padding:14px;border:1px solid var(--line);border-radius:9px"><div class="tip-icon">!</div><div><strong>Prototype limitation</strong><p>This standalone website is not connected to the actual Atria SIP Portal and does not sync with a server. Do not use it for real child records.</p></div></div></div></section>
+<section id="overviewView" class="panel" style="display:none"><div class="panel-head"><div><h2>Workspace overview</h2><p>Summary of observation activity in this browser.</p></div></div><div class="panel-body"><p style="color:var(--muted)">Use the navigation to create a new observation, review saved records, or read the guidelines.</p><button class="btn primary" type="button" data-go="form">＋ Add an observation</button><button class="btn" type="button" data-go="records" style="margin-left:8px">View records</button></div></section>
+</main>
+</div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const KEY="atriaStructuredObservationsV2";
+const categories=["General development","Behaviour","Motor skills","Language proficiency","Comprehension","Conceptual understanding"];
+const $=id=>document.getElementById(id);
+function getRecords(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return []}}
+function putRecords(items){localStorage.setItem(KEY,JSON.stringify(items))}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function todayISO(){let d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`}
+$("date").value=todayISO();
+let currentView="form";
+function toast(msg){$("toast").textContent=msg;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2600)}
+function navigate(view){
+ currentView=view;
+ ["form","records","guidance","overview"].forEach(v=>{const el=$(v+"View");el.style.display=(v===view)?(v==="form"?"grid":v==="records"?"block":"block"):"none"});
+ document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===view));
+ const labels={form:"Add observation",records:"Observation records",guidance:"Guidelines",overview:"Overview"};
+ const titles={form:"Structured educator observations",records:"Observation records",guidance:"Guidelines",overview:"Workspace overview"};
+ const subtitles={form:"Capture clear, dated observations in one organised place.",records:"Search, filter and review saved entries.",guidance:"A consistent approach to recording educator observations.",overview:"A quick summary of your observation workspace."};
+ $("crumbName").textContent=labels[view];$("pageTitle").textContent=titles[view];$("pageSubtitle").textContent=subtitles[view];
+ $("newBtn").style.display=view==="form"?"none":"inline-block";
+ if(view==="records")renderRecords();
+}
+document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>navigate(b.dataset.view)));
+document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>navigate(b.dataset.go)));
+$("newBtn").addEventListener("click",()=>navigate("form"));
+$("resetBtn").addEventListener("click",()=>{ $("observationForm").reset();$("student").value="Sample Student 01";$("date").value=todayISO(); });
+$("observationForm").addEventListener("submit",e=>{
+ e.preventDefault();
+ const item={id:Date.now().toString(36)+Math.random().toString(36).slice(2,8),student:$("student").value.trim(),date:$("date").value,category:$("category").value,details:$("details").value.trim()};
+ if(!item.student||!item.date||!item.category||!item.details){toast("Please complete all required fields.");return}
+ const items=getRecords();items.unshift(item);putRecords(items);
+ $("observationForm").reset();$("student").value="Sample Student 01";$("date").value=todayISO();
+ updateSummary();navigate("records");toast("Observation saved in this browser.");
+});
+function updateSummary(){
+ const items=getRecords();$("totalCount").textContent=items.length;
+ $("categoryCount").textContent=new Set(items.map(x=>x.category)).size;
+ const latest=[...items].sort((a,b)=>b.date.localeCompare(a.date))[0];
+ $("latestCount").textContent=latest?latest.date.slice(5).replace("-","/"):"—";
+ $("categoryStats").innerHTML=categories.map((c,i)=>`<div class="category-row"><div class="cat-name"><span class="dot"></span>${esc(c)}</div><span class="cat-count">${items.filter(x=>x.category===c).length}</span></div>`).join("");
+}
+function renderRecords(){
+ let items=getRecords();const q=$("search").value.trim().toLowerCase(),cat=$("filterCategory").value;
+ items=items.filter(x=>(!cat||x.category===cat)&&[x.student,x.date,x.category,x.details].some(v=>String(v).toLowerCase().includes(q)));
+ items.sort((a,b)=>$("sortOrder").value==="oldest"?a.date.localeCompare(b.date):b.date.localeCompare(a.date));
+ if(!items.length){$("recordsList").innerHTML='<div class="empty"><b>No matching observations</b>Try another search or add a new record.</div>';return}
+ $("recordsList").innerHTML=items.map(x=>`<article class="record"><div class="record-head"><div><h3>${esc(x.student)}</h3><div class="record-meta">Observation date: ${esc(x.date)}</div></div><span class="chip">${esc(x.category)}</span></div><p>${esc(x.details)}</p><div class="record-actions"><button class="mini-btn delete" type="button" data-remove="${esc(x.id)}">Delete record</button></div></article>`).join("");
+ $("recordsList").querySelectorAll("[data-remove]").forEach(b=>b.addEventListener("click",()=>{if(confirm("Delete this record from this browser?")){putRecords(getRecords().filter(x=>x.id!==b.dataset.remove));renderRecords();updateSummary();toast("Record deleted.")}}));
+}
+["search","filterCategory","sortOrder"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",renderRecords));
+$("exportBtn").addEventListener("click",()=>{
+ const items=getRecords();if(!items.length){toast("No records to export yet.");return}
+ const csv=[["Student ID / Name","Date","Category","Observation"],...items.map(x=>[x.student,x.date,x.category,x.details])].map(row=>row.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\r\n");
+ const blob=new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="atria-educator-observations.csv";a.click();URL.revokeObjectURL(url);toast("CSV export started.");
+});
+updateSummary();navigate("form");
+</script>
+</body>
+</html>
