@@ -1,21 +1,26 @@
-ATRIA STRUCTURED EDUCATOR OBSERVATIONS — PROTOTYPE
+ATRIA STRUCTURED EDUCATOR OBSERVATIONS - PROTOTYPE
 
 Files:
-- atria_structured_educator_observations.html: complete standalone website.
+- atria_structured_educator_observations.html: complete standalone website (includes observation form + record view).
+- simulated_observation_data.csv: simulated/sample observation data (fictional students only).
+- atria_structured_educator_observations.pdf: reference/export copy.
 
 How to run:
 1. Download the HTML file.
 2. Open it in a modern browser such as Chrome.
-3. Add a fictional/sample student ID, date, category, and observation.
-4. Save the record, then use Observation records to search/filter entries.
-5. Use Export CSV to download the saved records.
+3. The app preloads simulated observation data on first load so the record view is immediately populated.
+4. Use "Add observation" to enter a new fictional/sample student ID, date, category, and observation.
+5. Save the record, then use "Observation records" to search/filter entries.
+6. Use Export CSV to download the saved records.
 
 Included:
 - Professional dark dashboard layout
 - Responsive desktop/mobile design
-- Observation form with six categories
+- Observation form with six categories (observation form)
+- Observation records list with search, category filter, date sorting, and delete (record view)
+- Simulated observation data preloaded on first run
 - Browser-local record storage
-- Search, category filter, date sorting, delete, CSV export
+- CSV export
 - Summary cards and category counts
 
 Important:
