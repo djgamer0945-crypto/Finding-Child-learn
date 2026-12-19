@@ -19,21 +19,21 @@
   <div><div class="small-label">WORKSPACE</div><nav class="nav">
     <button type="button" data-view="overview"><span class="nav-icon">⌂</span><span class="nav-text">Overview</span></button>
     <button type="button" data-view="form" class="active"><span class="nav-icon">＋</span><span class="nav-text">Add observation</span></button>
-    <button type="button" data-view="records"><span class="nav-icon">▤</span><span class="nav-text">Observation records</span></button>
+    <button type="button" data-view="records"><span class="nav-icon">&#9776;</span><span class="nav-text">Observation records</span></button>
   </nav></div>
   <div><div class="small-label">REFERENCE</div><nav class="nav">
-    <button type="button" data-view="guidance"><span class="nav-icon">ⓘ</span><span class="nav-text">Guidelines</span></button>
+    <button type="button" data-view="guidance"><span class="nav-icon">i</span><span class="nav-text">Guidelines</span></button>
   </nav></div>
   <div class="side-bottom"><div class="avatar">D</div><div class="side-user"><strong style="font-size:12px">Educator Demo</strong><small>Prototype workspace</small></div></div>
 </aside>
 <div class="main">
 <header class="topbar"><div class="crumb">Workspace&nbsp; / &nbsp;<b id="crumbName">Add observation</b></div><div class="top-right"><span class="demo-tag">DEMO · NOT CONNECTED</span><div class="avatar" style="width:30px;height:30px;font-size:12px">D</div></div></header>
 <main class="content">
-<section class="page-head"><div><div class="eyebrow">Learning & development</div><h1 id="pageTitle">Structured educator observations</h1><p id="pageSubtitle">Capture clear, dated observations in one organised place.</p></div><button class="btn primary" id="newBtn" type="button">＋ New observation</button></section>
+<section class="page-head"><div><div class="eyebrow">Learning & development</div><h1 id="pageTitle">Structured educator observations</h1><p id="pageSubtitle">Capture clear, dated observations in one organised place.</p></div><button class="btn primary" id="newBtn" type="but+ New observation</button></section>
 <section class="metrics" aria-label="Summary statistics">
-  <div class="metric"><div class="metric-icon">▤</div><div><div class="label">Total records</div><div class="value" id="totalCount">0</div></div></div>
-  <div class="metric"><div class="metric-icon">✓</div><div><div class="label">Categories used</div><div class="value" id="categoryCount">0</div></div></div>
-  <div class="metric"><div class="metric-icon">◷</div><div><div class="label">Latest entry</div><div class="value" id="latestCount" style="font-size:17px;margin-top:7px">—</div></div></div>
+  <div class="metric"><div class="metric-icon">&#9776;</div><div><div class="label">Total records</div><div class="value" id="totalCount">0</div></div></div>
+  <div class="metric"><div class="metric-icon">&#10003;</div><div><div class="label">Categories used</div><div class="value" id="categoryCount">0</div></div></div>
+  <div class="metric"><div class="metric-icon">&#128197;</div><div><div class="label">Latest entry</div><div class="value" id="latestCount" style="font-size:17px;margin-top:7px">—</div></div></div>
 </section>
 <section id="formView" class="workspace">
   <div class="panel">
@@ -49,7 +49,7 @@
         <option value="">Choose a category</option><option>General development</option><option>Behaviour</option><option>Motor skills</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option>
       </select></div>
       <div class="field"><label for="details">What did you observe? *</label><textarea id="details" required maxlength="2000" placeholder="Write a factual, respectful description of the activity, response, or skill observed."></textarea><div class="help">Tip: describe what happened, rather than making assumptions or labels.</div></div>
-      <div class="form-footer"><div class="privacy">Use fictional/sample information only. This demo stores entries locally in this browser.</div><div class="form-buttons"><button class="btn" id="resetBtn" type="button">Reset</button><button class="btn primary" type="submit">Save record ↗</button></div></div>
+      <div class="form-footer"><div class="privacy">Use fictional/sample information only. This demo stores entries locally in this browser.</div><div class="form-buttons"><button class="btn" id="resetBtn" type="button">Reset</button><button class="btn primary" type="submit">Save record</button></div></div>
     </form>
   </div>
   <div class="right-stack">
@@ -62,8 +62,8 @@
   </div>
 </section>
 <section id="recordsView" class="records-view panel">
-  <div class="panel-head"><div><h2>Observation records</h2><p>Review entries created in this demo.</p></div><button class="btn" id="exportBtn" type="button">↓ Export CSV</button></div>
-  <div class="filterbar"><input id="search" type="search" placeholder="Search student or observation…" aria-label="Search records"><select id="filterCategory" aria-label="Filter by category"><option value="">All categories</option><option>General development</option><option>Behaviour</option><option>Motor skills</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option></select><select id="sortOrder" aria-label="Sort records"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
+  <div class="panel-head"><div><h2>Observation records</h2><p>Review entries created in this demo.</p></div><button class="btn" id="exportBtn" type="butExport CSV</button></div>
+  <div class="filterbar"><input id="search" type="search" placeholder="Search student or observation..." aria-label="Search records"><select id="filterCategory" aria-label="Filter by category"><option value="">All categories</option><option>General development</option><option>Behaviour</option><option>Motor skills</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option></select><select id="sortOrder" aria-label="Sort records"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
   <div id="recordsList" class="records-body"></div>
 </section>
 <section id="guidanceView" class="panel" style="display:none"><div class="panel-head"><div><h2>Guidelines for structured observations</h2><p>Suggested workflow based on the task brief.</p></div></div><div class="panel-body" style="max-width:760px"><ol style="padding-left:22px;color:#d3d8e2"><li style="margin:0 0 12px">Identify the sample student using a fictional name or ID.</li><li style="margin:0 0 12px">Set the date when the observation was made.</li><li style="margin:0 0 12px">Choose the best matching category: general development, behaviour, motor skills, language proficiency, comprehension, or conceptual understanding.</li><li style="margin:0 0 12px">Write a concise, factual note using plain language.</li><li style="margin:0 0 12px">Save the entry and verify it appears in Observation records.</li></ol><div class="tip" style="padding:14px;border:1px solid var(--line);border-radius:9px"><div class="tip-icon">!</div><div><strong>Prototype limitation</strong><p>This standalone website is not connected to the actual Atria SIP Portal and does not sync with a server. Do not use it for real child records.</p></div></div></div></section>
@@ -106,6 +106,18 @@ $("observationForm").addEventListener("submit",e=>{
  $("observationForm").reset();$("student").value="Sample Student 01";$("date").value=todayISO();
  updateSummary();navigate("records");toast("Observation saved in this browser.");
 });
+function seedData(){
+ if(getRecords().length) return;
+ const daysAgo=n=>{const x=new Date();x.setDate(x.getDate()-n);return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,"0")}-${String(x.getDate()).padStart(2,"0")}`};
+ putRecords([
+  {id:"sim-001",student:"Sample Student 01",date:daysAgo(1),category:"Language proficiency",details:"During circle time, the student named familiar classroom objects and used short sentences to describe a picture card. Responded to simple prompts with growing confidence."},
+  {id:"sim-002",student:"Sample Student 02",date:daysAgo(3),category:"Behaviour",details:"Transitioned between activities with minimal prompting and waited for a turn during a small-group game. Needed one reminder to use an indoor voice."},
+  {id:"sim-003",student:"Sample Student 01",date:daysAgo(5),category:"Motor skills",details:"Used child-safe scissors to cut along a straight line with steady hand control. Showed improved grip when holding a thick marker during drawing."},
+  {id:"sim-004",student:"Sample Student 03",date:daysAgo(7),category:"Comprehension",details:"After a short story, the student answered who and where questions correctly and pointed to the picture that matched the main event."},
+  {id:"sim-005",student:"Sample Student 02",date:daysAgo(10),category:"General development",details:"Participated in a guided sorting activity, followed two-step directions, and stayed engaged for the full session with occasional encouragement."},
+  {id:"sim-006",student:"Sample Student 03",date:daysAgo(12),category:"Conceptual understanding",details:"Sorted blocks by color and size independently and identified which group had more items when comparing two sets of counters."}
+ ]);
+}
 function updateSummary(){
  const items=getRecords();$("totalCount").textContent=items.length;
  $("categoryCount").textContent=new Set(items.map(x=>x.category)).size;
@@ -127,7 +139,7 @@ $("exportBtn").addEventListener("click",()=>{
  const csv=[["Student ID / Name","Date","Category","Observation"],...items.map(x=>[x.student,x.date,x.category,x.details])].map(row=>row.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\r\n");
  const blob=new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="atria-educator-observations.csv";a.click();URL.revokeObjectURL(url);toast("CSV export started.");
 });
-updateSummary();navigate("form");
+seedData();updateSummary();navigate("form");
 </script>
 </body>
 </html>
