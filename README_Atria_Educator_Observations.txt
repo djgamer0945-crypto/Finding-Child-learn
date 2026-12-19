@@ -25,3 +25,8 @@ Included:
 
 Important:
 This is a standalone demonstration prototype. It is not connected to the actual Atria SIP Portal or a server. Records remain in the browser where they were entered. Use fictional/sample information only; do not enter real children's personal information.
+
+Review checklist (for PR review):
+- Observation form: "Add observation" form captures Student name/sample ID, Observation date, Development category, and Observation details (required) and saves records.
+- Record view: "Observation records" lists saved entries with search, category filter, date sort, delete, and CSV export.
+- Simulated observation data: 6 fictional sample records preload on first run (and provided in simulated_observation_data.csv); no real child personal information.
