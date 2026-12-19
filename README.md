@@ -15,6 +15,17 @@
 
 ---
 
+## ✅ Review checklist (for submission/review)
+
+- Form + record view implemented (`atria_structured_educator_observations.html`)
+- Required fields visible (`*`): Student name/sample ID, Observation date, Development category, What did you observe?
+- Named categories (all 6): General development, Behaviour, Memory, Language proficiency, Comprehension, Conceptual understanding
+- Each record shows: simulated student, date, chosen category (visible), observation details
+- Simulated data only (Sample Student 01/02/03), no real child information
+- Full checklist: [`REVIEW_CHECKLIST.md`](REVIEW_CHECKLIST.md)
+
+![Form and record view preview](assets/form-record-preview.svg)
+
 ## ✨ What this prototype includes
 
 | Feature | What you get |
