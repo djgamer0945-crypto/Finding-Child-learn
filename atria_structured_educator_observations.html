@@ -77,6 +77,20 @@
       <span class="chip">Observation date</span>
       <span class="chip">Category (named)</span>
       <span class="chip">Observation details</span>
+    </div>    <div class="panel-body" style="padding-top:0;padding-bottom:8px">
+      <div class="step-label"><span class="step-number">i</span> Required named categories (all 6)</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px">
+        <span class="chip">General development</span><span class="chip">Behaviour</span><span class="chip">Memory</span><span class="chip">Language proficiency</span><span class="chip">Comprehension</span><span class="chip">Conceptual understanding</span>
+      </div>
+      <div class="step-label"><span class="step-number">i</span> Simulated sample records (non-identifying, no real child information)</div>
+      <div style="font-size:12px;color:#d6d9e2;line-height:1.7;margin-bottom:10px">
+        <div><b>Sample Student 01</b> (simulated) — <b>Date:</b> 2026-12-18 — <b>Category:</b> Language proficiency — "During circle time, the student named familiar classroom objects and used short sentences to describe a picture card. Responded to simple prompts with growing confidence."</div>
+        <div><b>Sample Student 02</b> (simulated) — <b>Date:</b> 2026-12-16 — <b>Category:</b> Behaviour — "Transitioned between activities with minimal prompting and waited for a turn during a small-group game. Needed one reminder to use an indoor voice."</div>
+        <div><b>Sample Student 01</b> (simulated) — <b>Date:</b> 2026-12-14 — <b>Category:</b> Memory — "Recalled three steps of a familiar classroom routine without prompts and remembered the names of two colours introduced earlier in the week."</div>
+        <div><b>Sample Student 03</b> (simulated) — <b>Date:</b> 2026-12-12 — <b>Category:</b> Comprehension — "After a short story, the student answered who and where questions correctly and pointed to the picture that matched the main event."</div>
+        <div><b>Sample Student 02</b> (simulated) — <b>Date:</b> 2026-12-09 — <b>Category:</b> General development — "Participated in a guided sorting activity, followed two-step directions, and stayed engaged for the full session with occasional encouragement."</div>
+        <div><b>Sample Student 03</b> (simulated) — <b>Date:</b> 2026-12-07 — <b>Category:</b> Conceptual understanding — "Sorted blocks by color and size independently and identified which group had more items when comparing two sets of counters."</div>
+      </div>
     </div>
   <div class="filterbar"><input id="search" type="search" placeholder="Search student or observation..." aria-label="Search records"><select id="filterCategory" aria-label="Filter by category"><option value="">All categories</option><option>General development</option><option>Behaviour</option><option>Motor skills</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option></select><select id="sortOrder" aria-label="Sort records"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
   <div id="recordsList" class="records-body"></div>
