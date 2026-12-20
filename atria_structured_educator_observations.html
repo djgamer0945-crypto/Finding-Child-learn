@@ -17,8 +17,8 @@
 <aside class="sidebar">
   <div class="logo"><span class="logo-mark">A</span><span class="logo-text">Atria <span style="color:#c58bea">SIP</span></span></div>
   <div><div class="small-label">WORKSPACE</div><nav class="nav">
-    <button type="button" data-view="overview"><span class="nav-icon">⌂</span><span class="nav-text">Overview</span></button>
-    <button type="button" data-view="form" class="active"><span class="nav-icon">＋</span><span class="nav-text">Add observation</span></button>
+    <button type="button" data-view="overview"><span class="nav-icon">âŒ‚</span><span class="nav-text">Overview</span></button>
+    <button type="button" data-view="form" class="active"><span class="nav-icon">ï¼‹</span><span class="nav-text">Add observation</span></button>
     <button type="button" data-view="records"><span class="nav-icon">&#9776;</span><span class="nav-text">Observation records</span></button>
   </nav></div>
   <div><div class="small-label">REFERENCE</div><nav class="nav">
@@ -27,17 +27,26 @@
   <div class="side-bottom"><div class="avatar">D</div><div class="side-user"><strong style="font-size:12px">Educator Demo</strong><small>Prototype workspace</small></div></div>
 </aside>
 <div class="main">
-<header class="topbar"><div class="crumb">Workspace&nbsp; / &nbsp;<b id="crumbName">Add observation</b></div><div class="top-right"><span class="demo-tag">DEMO · NOT CONNECTED</span><div class="avatar" style="width:30px;height:30px;font-size:12px">D</div></div></header>
+<header class="topbar"><div class="crumb">Workspace&nbsp; / &nbsp;<b id="crumbName">Add observation</b></div><div class="top-right"><span class="demo-tag">DEMO Â· NOT CONNECTED</span><div class="avatar" style="width:30px;height:30px;font-size:12px">D</div></div></header>
 <main class="content">
 <section class="page-head"><div><div class="eyebrow">Learning & development</div><h1 id="pageTitle">Structured educator observations</h1><p id="pageSubtitle">Capture clear, dated observations in one organised place.</p></div><button class="btn primary" id="newBtn" type="button">+ New observation</button></section>
 <section class="metrics" aria-label="Summary statistics">
   <div class="metric"><div class="metric-icon">&#9776;</div><div><div class="label">Total records</div><div class="value" id="totalCount">0</div></div></div>
   <div class="metric"><div class="metric-icon">&#10003;</div><div><div class="label">Categories used</div><div class="value" id="categoryCount">0</div></div></div>
-  <div class="metric"><div class="metric-icon">&#128197;</div><div><div class="label">Latest entry</div><div class="value" id="latestCount" style="font-size:17px;margin-top:7px">—</div></div></div>
+  <div class="metric"><div class="metric-icon">&#128197;</div><div><div class="label">Latest entry</div><div class="value" id="latestCount" style="font-size:17px;margin-top:7px">â€”</div></div></div>
 </section>
 <section id="formView" class="workspace">
   <div class="panel">
-    <div class="panel-head"><div><h2>New observation entry</h2><p>Complete the fields below to add a record.</p></div><span class="chip">FORM · 01</span></div>
+    <div class="panel-head"><div><h2>New observation entry</h2><p>Complete the fields below to add a record. Fields marked with * are required. All sample names are simulated (no real child information).</p></div><span class="chip">FORM 01</span></div>
+    <div class="panel-body" style="padding-top:0;padding-bottom:0">
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px 0">
+        <span class="chip">Required: Student/sample ID *</span>
+        <span class="chip">Required: Observation date *</span>
+        <span class="chip">Required: Category *</span>
+        <span class="chip">Required: Observation details *</span>
+        <span class="chip">Simulated student record (no real child)</span>
+      </div>
+    </div>
     <form id="observationForm" class="panel-body">
       <div class="step-label"><span class="step-number">1</span> Student & date</div>
       <div class="field-grid">
@@ -46,7 +55,7 @@
       </div>
       <div class="step-label" style="margin-top:5px"><span class="step-number">2</span> Observation details</div>
       <div class="field"><label for="category">Development category *</label><select id="category" required>
-        <option value="">Choose a category</option><option>General development</option><option>Behaviour</option><option>Motor skills</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option>
+        <option value="">Choose a category</option><option>General development</option><option>Behaviour</option><option>Memory</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option>
       </select></div>
       <div class="field"><label for="details">What did you observe? *</label><textarea id="details" required maxlength="2000" placeholder="Write a factual, respectful description of the activity, response, or skill observed."></textarea><div class="help">Tip: describe what happened, rather than making assumptions or labels.</div></div>
       <div class="form-footer"><div class="privacy">Use fictional/sample information only. This demo stores entries locally in this browser.</div><div class="form-buttons"><button class="btn" id="resetBtn" type="button">Reset</button><button class="btn primary" type="submit">Save record</button></div></div>
@@ -55,26 +64,46 @@
   <div class="right-stack">
     <div class="panel"><div class="panel-head"><div><h2>Observation categories</h2><p>Records by selected category</p></div></div><div class="panel-body"><div class="category-list" id="categoryStats"></div></div></div>
     <div class="panel"><div class="panel-head"><div><h2>Good observation practice</h2><p>Quick reminders for educators</p></div></div><div class="panel-body" style="display:grid;gap:15px">
-      <div class="tip"><div class="tip-icon">◎</div><div><strong>Be specific</strong><p>Record actions or words that were actually observed.</p></div></div>
-      <div class="tip"><div class="tip-icon">◷</div><div><strong>Add a date</strong><p>A date helps place the observation in context.</p></div></div>
-      <div class="tip"><div class="tip-icon">◇</div><div><strong>Choose one category</strong><p>Select the category that best matches the observation.</p></div></div>
+      <div class="tip"><div class="tip-icon">â—Ž</div><div><strong>Be specific</strong><p>Record actions or words that were actually observed.</p></div></div>
+      <div class="tip"><div class="tip-icon">â—·</div><div><strong>Add a date</strong><p>A date helps place the observation in context.</p></div></div>
+      <div class="tip"><div class="tip-icon">â—‡</div><div><strong>Choose one category</strong><p>Select the category that best matches the observation.</p></div></div>
     </div></div>
   </div>
 </section>
 <section id="recordsView" class="records-view panel">
-  <div class="panel-head"><div><h2>Observation records</h2><p>Review entries created in this demo.</p></div><button class="btn" id="exportBtn" type="button">Export CSV</button></div>
-  <div class="filterbar"><input id="search" type="search" placeholder="Search student or observation..." aria-label="Search records"><select id="filterCategory" aria-label="Filter by category"><option value="">All categories</option><option>General development</option><option>Behaviour</option><option>Motor skills</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option></select><select id="sortOrder" aria-label="Sort records"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
+  <div class="panel-head"><div><h2>Observation records</h2><p>Review saved entries. Each record shows the simulated student, observation date, category, and observation details.</p></div><button class="btn" id="exportBtn" type="button">Export CSV</button></div>
+    <div class="filterbar" style="padding-top:0">
+      <span class="chip">Record details shown: Simulated student</span>
+      <span class="chip">Observation date</span>
+      <span class="chip">Category (named)</span>
+      <span class="chip">Observation details</span>
+    </div>    <div class="panel-body" style="padding-top:0;padding-bottom:8px">
+      <div class="step-label"><span class="step-number">i</span> Required named categories (all 6)</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px">
+        <span class="chip">General development</span><span class="chip">Behaviour</span><span class="chip">Memory</span><span class="chip">Language proficiency</span><span class="chip">Comprehension</span><span class="chip">Conceptual understanding</span>
+      </div>
+      <div class="step-label"><span class="step-number">i</span> Simulated sample records (non-identifying, no real child information)</div>
+      <div style="font-size:12px;color:#d6d9e2;line-height:1.7;margin-bottom:10px">
+        <div><b>Sample Student 01</b> (simulated) — <b>Date:</b> 2026-12-18 — <b>Category:</b> Language proficiency — "During circle time, the student named familiar classroom objects and used short sentences to describe a picture card. Responded to simple prompts with growing confidence."</div>
+        <div><b>Sample Student 02</b> (simulated) — <b>Date:</b> 2026-12-16 — <b>Category:</b> Behaviour — "Transitioned between activities with minimal prompting and waited for a turn during a small-group game. Needed one reminder to use an indoor voice."</div>
+        <div><b>Sample Student 01</b> (simulated) — <b>Date:</b> 2026-12-14 — <b>Category:</b> Memory — "Recalled three steps of a familiar classroom routine without prompts and remembered the names of two colours introduced earlier in the week."</div>
+        <div><b>Sample Student 03</b> (simulated) — <b>Date:</b> 2026-12-12 — <b>Category:</b> Comprehension — "After a short story, the student answered who and where questions correctly and pointed to the picture that matched the main event."</div>
+        <div><b>Sample Student 02</b> (simulated) — <b>Date:</b> 2026-12-09 — <b>Category:</b> General development — "Participated in a guided sorting activity, followed two-step directions, and stayed engaged for the full session with occasional encouragement."</div>
+        <div><b>Sample Student 03</b> (simulated) — <b>Date:</b> 2026-12-07 — <b>Category:</b> Conceptual understanding — "Sorted blocks by color and size independently and identified which group had more items when comparing two sets of counters."</div>
+      </div>
+    </div>
+  <div class="filterbar"><input id="search" type="search" placeholder="Search student or observation..." aria-label="Search records"><select id="filterCategory" aria-label="Filter by category"><option value="">All categories</option><option>General development</option><option>Behaviour</option><option>Memory</option><option>Language proficiency</option><option>Comprehension</option><option>Conceptual understanding</option></select><select id="sortOrder" aria-label="Sort records"><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select></div>
   <div id="recordsList" class="records-body"></div>
 </section>
 <section id="guidanceView" class="panel" style="display:none"><div class="panel-head"><div><h2>Guidelines for structured observations</h2><p>Suggested workflow based on the task brief.</p></div></div><div class="panel-body" style="max-width:760px"><ol style="padding-left:22px;color:#d3d8e2"><li style="margin:0 0 12px">Identify the sample student using a fictional name or ID.</li><li style="margin:0 0 12px">Set the date when the observation was made.</li><li style="margin:0 0 12px">Choose the best matching category: general development, behaviour, motor skills, language proficiency, comprehension, or conceptual understanding.</li><li style="margin:0 0 12px">Write a concise, factual note using plain language.</li><li style="margin:0 0 12px">Save the entry and verify it appears in Observation records.</li></ol><div class="tip" style="padding:14px;border:1px solid var(--line);border-radius:9px"><div class="tip-icon">!</div><div><strong>Prototype limitation</strong><p>This standalone website is not connected to the actual Atria SIP Portal and does not sync with a server. Do not use it for real child records.</p></div></div></div></section>
-<section id="overviewView" class="panel" style="display:none"><div class="panel-head"><div><h2>Workspace overview</h2><p>Summary of observation activity in this browser.</p></div></div><div class="panel-body"><p style="color:var(--muted)">Use the navigation to create a new observation, review saved records, or read the guidelines.</p><button class="btn primary" type="button" data-go="form">＋ Add an observation</button><button class="btn" type="button" data-go="records" style="margin-left:8px">View records</button></div></section>
+<section id="overviewView" class="panel" style="display:none"><div class="panel-head"><div><h2>Workspace overview</h2><p>Summary of observation activity in this browser.</p></div></div><div class="panel-body"><p style="color:var(--muted)">Use the navigation to create a new observation, review saved records, or read the guidelines.</p><button class="btn primary" type="button" data-go="form">ï¼‹ Add an observation</button><button class="btn" type="button" data-go="records" style="margin-left:8px">View records</button></div></section>
 </main>
 </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
 <script>
 const KEY="atriaStructuredObservationsV2";
-const categories=["General development","Behaviour","Motor skills","Language proficiency","Comprehension","Conceptual understanding"];
+const categories=["General development","Behaviour","Memory","Language proficiency","Comprehension","Conceptual understanding"];
 const $=id=>document.getElementById(id);
 function getRecords(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return []}}
 function putRecords(items){localStorage.setItem(KEY,JSON.stringify(items))}
@@ -89,7 +118,7 @@ function navigate(view){
  document.querySelectorAll("[data-view]").forEach(b=>b.classList.toggle("active",b.dataset.view===view));
  const labels={form:"Add observation",records:"Observation records",guidance:"Guidelines",overview:"Overview"};
  const titles={form:"Structured educator observations",records:"Observation records",guidance:"Guidelines",overview:"Workspace overview"};
- const subtitles={form:"Capture clear, dated observations in one organised place.",records:"Search, filter and review saved entries.",guidance:"A consistent approach to recording educator observations.",overview:"A quick summary of your observation workspace."};
+ const subtitles={form:"Capture clear, dated observations in one organised place. Use the named categories, a date, and a simulated student record.",records:"Search, filter and review saved entries.",guidance:"A consistent approach to recording educator observations.",overview:"A quick summary of your observation workspace."};
  $("crumbName").textContent=labels[view];$("pageTitle").textContent=titles[view];$("pageSubtitle").textContent=subtitles[view];
  $("newBtn").style.display=view==="form"?"none":"inline-block";
  if(view==="records")renderRecords();
@@ -112,7 +141,7 @@ function seedData(){
  putRecords([
   {id:"sim-001",student:"Sample Student 01",date:daysAgo(1),category:"Language proficiency",details:"During circle time, the student named familiar classroom objects and used short sentences to describe a picture card. Responded to simple prompts with growing confidence."},
   {id:"sim-002",student:"Sample Student 02",date:daysAgo(3),category:"Behaviour",details:"Transitioned between activities with minimal prompting and waited for a turn during a small-group game. Needed one reminder to use an indoor voice."},
-  {id:"sim-003",student:"Sample Student 01",date:daysAgo(5),category:"Motor skills",details:"Used child-safe scissors to cut along a straight line with steady hand control. Showed improved grip when holding a thick marker during drawing."},
+  {id:"sim-003",student:"Sample Student 01",date:daysAgo(5),category:"Memory",details:"Recalled three steps of a familiar classroom routine without prompts and remembered the names of two colours introduced earlier in the week."},
   {id:"sim-004",student:"Sample Student 03",date:daysAgo(7),category:"Comprehension",details:"After a short story, the student answered who and where questions correctly and pointed to the picture that matched the main event."},
   {id:"sim-005",student:"Sample Student 02",date:daysAgo(10),category:"General development",details:"Participated in a guided sorting activity, followed two-step directions, and stayed engaged for the full session with occasional encouragement."},
   {id:"sim-006",student:"Sample Student 03",date:daysAgo(12),category:"Conceptual understanding",details:"Sorted blocks by color and size independently and identified which group had more items when comparing two sets of counters."}
@@ -122,7 +151,7 @@ function updateSummary(){
  const items=getRecords();$("totalCount").textContent=items.length;
  $("categoryCount").textContent=new Set(items.map(x=>x.category)).size;
  const latest=[...items].sort((a,b)=>b.date.localeCompare(a.date))[0];
- $("latestCount").textContent=latest?latest.date.slice(5).replace("-","/"):"—";
+ $("latestCount").textContent=latest?latest.date.slice(5).replace("-","/"):"â€”";
  $("categoryStats").innerHTML=categories.map((c,i)=>`<div class="category-row"><div class="cat-name"><span class="dot"></span>${esc(c)}</div><span class="cat-count">${items.filter(x=>x.category===c).length}</span></div>`).join("");
 }
 function renderRecords(){
@@ -130,7 +159,7 @@ function renderRecords(){
  items=items.filter(x=>(!cat||x.category===cat)&&[x.student,x.date,x.category,x.details].some(v=>String(v).toLowerCase().includes(q)));
  items.sort((a,b)=>$("sortOrder").value==="oldest"?a.date.localeCompare(b.date):b.date.localeCompare(a.date));
  if(!items.length){$("recordsList").innerHTML='<div class="empty"><b>No matching observations</b>Try another search or add a new record.</div>';return}
- $("recordsList").innerHTML=items.map(x=>`<article class="record"><div class="record-head"><div><h3>${esc(x.student)}</h3><div class="record-meta">Observation date: ${esc(x.date)}</div></div><span class="chip">${esc(x.category)}</span></div><p>${esc(x.details)}</p><div class="record-actions"><button class="mini-btn delete" type="button" data-remove="${esc(x.id)}">Delete record</button></div></article>`).join("");
+ $("recordsList").innerHTML=items.map(x=>`<article class="record"><div class="record-head"><div><h3>${esc(x.student)}</h3><div class="record-meta">Simulated student record &bull; Observation date: ${esc(x.date)}</div></div><span class="chip">Category: ${esc(x.category)}</span></div><p>${esc(x.details)}</p><div class="record-actions"><button class="mini-btn delete" type="button" data-remove="${esc(x.id)}">Delete record</button></div></article>`).join("");
  $("recordsList").querySelectorAll("[data-remove]").forEach(b=>b.addEventListener("click",()=>{if(confirm("Delete this record from this browser?")){putRecords(getRecords().filter(x=>x.id!==b.dataset.remove));renderRecords();updateSummary();toast("Record deleted.")}}));
 }
 ["search","filterCategory","sortOrder"].forEach(id=>$(id).addEventListener(id==="search"?"input":"change",renderRecords));
@@ -143,3 +172,4 @@ seedData();updateSummary();navigate("form");
 </script>
 </body>
 </html>
+
